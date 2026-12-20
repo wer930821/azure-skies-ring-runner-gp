@@ -1,14 +1,15 @@
-// Azure Skies — Ring Runner GP, entrypoint (Node 22, standard library only).
-// The game is one self-contained page at game/index.html: you race three rival
-// pilots (Ruby, Jade, Amber) through twelve gold rings over mountains, a lake
-// and a small town, tuck into their slipstream to recharge boost, then land
-// on the runway. Canvas-drawn, offline, no library, no network request.
+// Azure Skies — Ring Runner GP entrypoint (Node 22, standard library only).
+// The game is one self-contained page at game/index.html: race three rival
+// pilots (Ruby, Jade, Amber) through twelve gold rings over snow-capped
+// mountains, a lake and a small town, slipstream them to recharge boost,
+// collect stars, fight side-wind gusts, then land on the runway for a
+// position bonus and a grade. Canvas-drawn, offline, no network requests.
 // This program hands the entry in: it copies game/ and screenshots/ beside
 // this file to the output directory and writes dossier.json there with the
 // vendored make.fun library, so the judge reads exactly this repository.
+// Open game/index.html in a desktop browser and press ENTER to race.
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
-// Then open game/index.html in a desktop browser and press ENTER to race.
 
 import { cpSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { closeSync, lstatSync, openSync, readdirSync, readSync } from 'node:fs';
@@ -41,7 +42,6 @@ try {
     join(out, 'dossier.json'),
     buildDossier(out, caps),
   );
-  console.log('Azure Skies GP handed in: race game, screenshots and dossier are in ' + out);
 } catch (err) {
   if (!(err instanceof DossierError)) throw err;
   // buildDossier stops at its first refusal; print every one, each path with the cap it is over, and exit 1. The

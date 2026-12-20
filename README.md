@@ -6,14 +6,15 @@
 
 Azure Skies — Ring Runner GP: an original flight-racing game. Pilot a
 light-blue propeller plane against three rival pilots — Ruby, Jade and
-Amber — over snow-capped mountains, a lake, patchwork fields and a small
-town. Race through 12 gold rings with combo multipliers, tuck into a
-rival's slipstream to recharge your boost, collect stars, fight side-wind
-gusts, watch the live P1–P4 standings, then land on the runway for a
-position bonus and a grade. Three difficulties, full instrument HUD
-(airspeed, altitude, heading, compass tape, artificial horizon, throttle),
-engine sound, stall and crash — all in one offline HTML file, no network
-requests.
+Amber — over snow-capped mountains, a lake, a winding river, patchwork
+fields and a small town with a windmill and a hot-air balloon. Race
+through 12 gold rings with combo multipliers and perfect-centre bonuses,
+tuck into a rival's slipstream to recharge your boost, collect stars,
+fight side-wind gusts, watch the live P1–P4 standings, then land on the
+runway for a position bonus and an S/A/B/C/D grade. Three difficulties,
+full instrument HUD (airspeed, altitude, heading, compass tape,
+artificial horizon, throttle, wind), engine sound, stall warning and
+crash handling — all in one offline HTML file, no network requests.
 
 ## Run it
 
